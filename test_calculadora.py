@@ -9,3 +9,6 @@ class Pruebas(unittest.TestCase):
 
     def test_resta(self):
         self.assertAlmostEqual(c.resta(2, 3.5), -1.5)
+
+    def test_multiplicacion(self):
+        self.assertAlmostEqual(c.multiplicacion(-2, 1.5), -3)
