@@ -1,0 +1,24 @@
+suma RED: 1
+suma GREEN: 0
+resta RED: 1
+resta GREEN: 0
+multiplicacion RED: 1
+multiplicacion GREEN: 0
+division RED: 1
+division GREEN: 0
+raiz RED: 1
+raiz GREEN: 0
+exponencial RED: 1
+exponencial GREEN: 0
+
+test_division (test_calculadora.Pruebas.test_division) ... ok
+test_exponencial (test_calculadora.Pruebas.test_exponencial) ... ok
+test_multiplicacion (test_calculadora.Pruebas.test_multiplicacion) ... ok
+test_raiz (test_calculadora.Pruebas.test_raiz) ... ok
+test_resta (test_calculadora.Pruebas.test_resta) ... ok
+test_suma (test_calculadora.Pruebas.test_suma) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
