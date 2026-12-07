@@ -24,3 +24,8 @@ class Pruebas(unittest.TestCase):
             self.assertLess(abs(c.raiz(x)-esperado), 1e-3)
         with self.assertRaises(ValueError):
             c.raiz(-1)
+
+    def test_exponencial(self):
+        for x, esperado in [(0, 1), (1, 2.71828182846),
+                            (-2, 0.13533528324), (5, 148.413159103)]:
+            self.assertLess(abs(c.exponencial(x)-esperado), 1e-3)
