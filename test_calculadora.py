@@ -12,3 +12,8 @@ class Pruebas(unittest.TestCase):
 
     def test_multiplicacion(self):
         self.assertAlmostEqual(c.multiplicacion(-2, 1.5), -3)
+
+    def test_division(self):
+        self.assertAlmostEqual(c.division(5, 2), 2.5)
+        with self.assertRaises(ZeroDivisionError):
+            c.division(1, 0)
