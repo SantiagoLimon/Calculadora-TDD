@@ -6,3 +6,6 @@ class Pruebas(unittest.TestCase):
 
     def test_suma(self):
         self.assertAlmostEqual(c.suma(2.5, -1), 1.5)
+
+    def test_resta(self):
+        self.assertAlmostEqual(c.resta(2, 3.5), -1.5)
