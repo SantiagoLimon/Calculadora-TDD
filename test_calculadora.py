@@ -17,3 +17,10 @@ class Pruebas(unittest.TestCase):
         self.assertAlmostEqual(c.division(5, 2), 2.5)
         with self.assertRaises(ZeroDivisionError):
             c.division(1, 0)
+
+    def test_raiz(self):
+        for x, esperado in [(0, 0), (2, 1.41421356237),
+                            (0.25, 0.5), (100, 10)]:
+            self.assertLess(abs(c.raiz(x)-esperado), 1e-3)
+        with self.assertRaises(ValueError):
+            c.raiz(-1)
