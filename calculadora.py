@@ -32,3 +32,20 @@ def raiz(x):
             return nuevo
         y = nuevo
     raise ArithmeticError("Sin convergencia")
+
+
+def exponencial(x):
+    # Taylor con reducción de argumento y cuadrados sucesivos.
+    if not -20 <= x <= 20:
+        raise ValueError("Intervalo admitido: [-20, 20]")
+    k = 0
+    while abs(x) > 0.5:
+        x = division(x, 2)
+        k = suma(k, 1)
+    total = termino = 1.0
+    for n in range(1, 21):
+        termino = division(multiplicacion(termino, x), n)
+        total = suma(total, termino)
+    for _ in range(k):
+        total = multiplicacion(total, total)
+    return total
